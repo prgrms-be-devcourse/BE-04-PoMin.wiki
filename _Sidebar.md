@@ -6,10 +6,6 @@
 
 * [포민 전체 규칙](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
-* [고객팀 규칙]()
-
-* [사장팀 규칙]()
-
 </details>
 <br>
 <details>
