@@ -1,2 +1,3 @@
 - [ERD](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/ERD)
 - [Features](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/Features) 
+- [팀 문화](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
