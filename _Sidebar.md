@@ -14,6 +14,8 @@
 
 * [프로젝트 정보]()
 
+* [시나리오]()
+
 * [API 명세서]()
 
 * [테이블 설계](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/ERD)
