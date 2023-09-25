@@ -19,7 +19,7 @@
 
 * [API 명세서]()
 
-* <details> 도메인 분석 </details>
+* 도메인 분석
 
 * [테이블 설계](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/ERD)
 
