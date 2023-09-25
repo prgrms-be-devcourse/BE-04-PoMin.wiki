@@ -1,2 +1,2 @@
 - [ERD](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/ERD)
-- [Feature](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/Feature) 
+- [Features](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/Features) 
