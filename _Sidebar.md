@@ -14,7 +14,7 @@
 
 * [프로젝트 정보]()
 
-* [시나리오]()
+* [시나리오](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 * [API 명세서]()
 
