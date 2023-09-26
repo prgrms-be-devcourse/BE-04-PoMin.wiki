@@ -4,7 +4,7 @@
 <details>
 <summary>🖊 규칙</summary>
 
-* [포민 전체 규칙](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
+* [포민 전체 규칙](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EA%B0%95%EB%82%A8%EA%B5%AC%EC%97%90%EC%84%9C-%EC%9D%BC-%EC%9E%98%ED%95%98%EB%8A%94-5%EA%B0%80%EC%A7%80-%EA%B7%9C%EC%B9%99)
 
 * [Github Branch 전략](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/branch-%EC%A0%84%EB%9E%B5)
 </details>
