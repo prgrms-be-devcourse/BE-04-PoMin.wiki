@@ -12,9 +12,9 @@
 <details>
 <summary>💻 프로젝트</summary>
 
-* [프로젝트 정보]()
-
 * [도메인 분석](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
+
+* [유저 스토리](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/Features)
 
 * [시나리오](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
