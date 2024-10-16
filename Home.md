@@ -18,7 +18,7 @@
   - [주문](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%A3%BC%EB%AC%B8)
   - [결제](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EA%B2%B0%EC%A0%9C)
 - ##### 사장팀 
-  - [가게](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%82%AC%EC%9E%A5-%E2%80%90-%EA%B0%80%EA%B2%8C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
+  - [가게](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EA%B0%80%EA%B2%8C-%E2%80%90-%EC%82%AC%EC%9E%A5)
   - [주문](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%A3%BC%EB%AC%B8-%E2%80%90-%EC%82%AC%EC%9E%A5)
   - [정산](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/%EC%A0%95%EC%82%B0)
 #### [유저 스토리](https://github.com/prgrms-be-devcourse/BE-04-PoMin/wiki/Features)
